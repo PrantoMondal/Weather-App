@@ -46,4 +46,5 @@ app.*.map.json
 
 # FVM Version Cache
 .fvm/
-.env
+config.bat
+node_modules
